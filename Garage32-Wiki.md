@@ -1,6 +1,4 @@
-# Garage32 Wiki
-
-Welcome to the Garage Wiki — the home for all models, textures, and in‑game summon instructions.
+Welcome to the Garage32 Wiki — the home for all models, textures, and in‑game summon instructions.
 
 > Models & textures by **Tim Kang** ([slug\_7](https://www.instagram.com/[slug_7](https://www.instagram.com/slug_7/)/))
 
