@@ -1,4 +1,4 @@
-# 🚗 Garage Wiki
+# Garage32 Wiki
 
 Welcome to the Garage Wiki — the home for all models, textures, and in‑game summon instructions.
 
